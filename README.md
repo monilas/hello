@@ -15,12 +15,13 @@ of a storage backend.
 
 The sever implements 4 endpoints.
 
-`/hello/{key}`: Should increment the hello counter in the database and return info about the key.
+`/hello/{key}`: Should increment the hello counter in the database and return info about the hello key.
 
 `/background-hello/count/{key}`: Starts a background job to increment the given key in the background.
 
 `/channel-hello/{key}`: Uses a channel based approach to increment a hello key 10 times.
 
-`/many-hello/{count}`: Creates a list of `count` hellos and returns these hellos along with a count of how many of them are odd-numbered.
+`/many-hello/{count}`: Creates a list of `count` hellos suffixed by and index, e.g. `["hello 1", ... "hello n"]` and 
+returns these hellos along with a count of how many of them have an odd-numbered suffix.
 
 

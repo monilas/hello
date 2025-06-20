@@ -43,7 +43,7 @@ func (s *Server) configureRoutes() {
 
 	mux.HandleFunc("/hello/{hello}", s.helloHandler)
 	mux.HandleFunc("/many-hello/{count}", s.manyHelloHandler)
-	mux.HandleFunc("/background-hello/{hello}", s.backgroundHelloHandler)
+	mux.HandleFunc("/background-hello/{hello}", s.background_hello_handler)
 	mux.HandleFunc("/channel-hello/{hello}", s.channelHelloHandler)
 
 	s.Handler = mux
